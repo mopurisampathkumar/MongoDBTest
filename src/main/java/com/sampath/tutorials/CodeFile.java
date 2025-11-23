@@ -3,6 +3,7 @@ package com.sampath.tutorials;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
+import jakarta.annotation.Generated;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -16,7 +17,7 @@ public class CodeFile {
     private String id;
     private String fileName;
     private String content;
-    private long updatedAt;
+    private String updatedAt;
 	
 
 }

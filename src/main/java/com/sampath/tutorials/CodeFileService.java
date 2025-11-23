@@ -12,13 +12,13 @@ public class CodeFileService {
 	private CodeFileRepository codeFileRepository;
 	
 	public CodeFile createFile(CodeFile file) {
-        file.setUpdatedAt(System.currentTimeMillis());
+        file.setUpdatedAt(System.currentTimeMillis()+"");
         return codeFileRepository.save(file);
     }
 	public CodeFile updateFile(String id, String content) {
         CodeFile file = codeFileRepository.findById(id).orElseThrow();
         file.setContent(content);
-        file.setUpdatedAt(System.currentTimeMillis());
+        file.setUpdatedAt(System.currentTimeMillis()+"");
         return codeFileRepository.save(file);
     }
 	public List<CodeFile> getAll() {
